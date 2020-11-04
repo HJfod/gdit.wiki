@@ -1,1 +1,1 @@
-# [Home}(https://github.com/HJfod/gdit/wiki)
+# [Home](https://github.com/HJfod/gdit/wiki)
